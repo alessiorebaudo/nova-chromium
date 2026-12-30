@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guida di Nova</title>
+  <meta name="description" content="Come si usa Nova: schede, barra comandi, spazi, vista divisa, strumenti e scorciatoie.">
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="testata">
+    <a class="marchio" href="it.html"><img src="img/logo.png" alt="">Nova</a>
+    <nav><a href="guida.html" aria-current="page">Guida</a><a href="https://github.com/alessiorebaudo/nova-chromium">GitHub</a><a href="it.html#scarica">Scarica</a><a class="lingua" href="guide.html" lang="en" hreflang="en">English</a></nav>
+  </header>
+  <main class="largo guida">
+    <h1>Guida di Nova</h1>
+    <p>Gli stessi argomenti della guida dentro il browser. Le scorciatoie si possono cambiare in Impostazioni.</p>
+    <input id="cerca" class="vetro" type="search" placeholder="Cerca nella guida, per esempio: password" aria-label="Cerca nella guida">
+    <p id="niente" hidden>Nessun argomento trovato. Prova con una parola più corta.</p>
+    <div class="gruppo">
+      <h2>Per iniziare</h2>
+      <details open><summary>Benvenuto in Nova</summary>
+        <p>Le schede stanno a sinistra: sopra la riga quelle salvate, sotto quelle aperte.</p>
+        <ul><li><b>Salvare.</b> Trascina la scheda sopra la riga, oppure ⌘D per scegliere nome e posto.</li><li><b>Link fisso.</b> Una fissata riparte sempre dal suo indirizzo: chiudendola resta al suo posto.</li><li><b>Cartelle.</b> Anche una dentro l'altra. Tasto destro → Rinomina per nome e icona.</li><li><b>In fondo.</b> Spazi, download, Strumenti (la bacchetta) e impostazioni.</li><li><b>Vieni da Nova o da un altro browser?</b> Porti tutto qui da Importa: l'altro browser non viene toccato.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌘S</kbd></td><td>Mostra o nascondi la sidebar</td></tr><tr><td><kbd>⌘D</kbd></td><td>Aggiungi ai segnalibri…</td></tr><tr><td><kbd>⇧⌘D</kbd></td><td>Fissa o rimuovi dai fissati</td></tr><tr><td><kbd>⌥⌘N</kbd></td><td>Nuova cartella</td></tr></table>
+      </details>
+      <details><summary>La barra ⌘T</summary>
+        <p>Scrivi un indirizzo, una ricerca, un comando o il nome di una scheda: trova tutto da qui.</p>
+        <ul><li><b>Filtri.</b> &gt; solo comandi, @ solo schede, # cronologia e archivio.</li><li><b>Ricerca nei siti.</b> Scrivi "maps" o "yt", premi Tab e cerchi dentro quel sito.</li><li><b>Calcoli.</b> Scrivi 12*7+3: Invio copia il risultato.</li><li><b>Impostazioni.</b> Scrivi il nome di una qualsiasi per cambiarla subito.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌘T</kbd></td><td>Nuova scheda</td></tr><tr><td><kbd>⌘L</kbd></td><td>Apri indirizzo nella scheda corrente</td></tr><tr><td><kbd>⌥⌘V</kbd></td><td>Nuova scheda dagli appunti</td></tr></table>
+      </details>
+      <details><summary>Spazi e profili</summary>
+        <p>Gruppi di schede separati, per esempio lavoro e personale, ognuno con colore e icona.</p>
+        <ul><li><b>Cambiare spazio.</b> Un clic sui pallini, ⌃1…⌃5 o scorrendo sulla sidebar con due dita.</li><li><b>Tasto destro sul pallino.</b> Nuovo spazio, colori, icona, ordine, rinomina ed elimina.</li><li><b>Colore.</b> La finestra lo prende dal sito o dallo spazio: scegli in Aspetto.</li><li><b>Profili separati.</b> Cookie, accessi, cronologia e password propri per ogni spazio con profilo.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌥⌘→</kbd></td><td>Spazio successivo</td></tr><tr><td><kbd>⌥⌘←</kbd></td><td>Spazio precedente</td></tr></table>
+      </details>
+      <details><summary>Vista divisa e anteprime</summary>
+        <p>Più pagine insieme, senza perdere quella che stai guardando.</p>
+        <ul><li><b>Vista divisa.</b> Da due a quattro pagine.</li><li><b>Anteprima (Peek).</b> ⇧ clic apre un link sopra la pagina; tenendo premuto su un link succede lo stesso. Dalle fissate succede da solo per gli altri siti.</li><li><b>Tenerla.</b> ⌘O la trasforma in una scheda, Esc la chiude.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌃=</kbd></td><td>Split view con la scheda precedente</td></tr><tr><td><kbd>⌘O</kbd></td><td>Apri Peek o la mini finestra in una scheda</td></tr></table>
+      </details>
+      <details><summary>Strumenti</summary>
+        <p>La bacchetta in fondo alla sidebar. La pagina resta visibile; Esc torna alle schede.</p>
+        <ul><li><b>Lettura.</b> Solo testo e immagini, con sfondo e carattere che preferisci.</li><li><b>Traduci.</b> La pagina nella tua lingua.</li><li><b>AI.</b> Domande e riassunti sulla pagina che guardi.</li><li><b>Note.</b> Una per sito, si salva da sola.</li><li><b>Boosts.</b> Clicca un blocco della pagina per nasconderlo o cambiarne colori e caratteri.</li><li><b>Scrittura.</b> Correzione, maiuscole, virgolette e sostituzioni di macOS: spente finché non le accendi.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌥⌘R</kbd></td><td>Modalità lettura</td></tr><tr><td><kbd>⌃⌘T</kbd></td><td>Traduci la pagina</td></tr></table>
+      </details>
+    </div>
+    <div class="gruppo">
+      <h2>Altri argomenti</h2>
+      <details><summary>Passare tra le schede</summary>
+        <p>Le schede aperte restano pronte: il passaggio è immediato.</p>
+        <ul><li><b>⌃Tab.</b> Torna alla scheda di prima.</li><li><b>Chiusa per sbaglio?</b> La riapri, oppure la ritrovi in Cronologia.</li><li><b>Alla riapertura</b> tornano schede e accessi ai siti.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌃Tab</kbd></td><td>Schede recenti con anteprime (tieni ⌃ e ripeti Tab)</td></tr><tr><td><kbd>⇧⌘T</kbd></td><td>Riapri scheda chiusa</td></tr></table>
+      </details>
+      <details><summary>Link delle altre app</summary>
+        <p>I link di Mail, Messaggi e delle altre app dove vuoi tu.</p>
+        <ul><li><b>Browser predefinito.</b> I link delle altre app si aprono in una mini finestra; ⌘O li porta in una scheda.</li><li><b>Regole dei link.</b> Scegli in quale spazio si aprono: per esempio github.com sempre in Lavoro.</li><li><b>Finestre dei siti.</b> Se un sito prova ad aprirne una senza un tuo clic, Nova la ferma e te lo dice.</li></ul>
+      </details>
+      <details><summary>Cercare nella pagina e AI</summary>
+        <p>⌘F cerca nella pagina e, se non trova, Invio lo chiede all’AI. Domande e riassunti anche in Strumenti → AI.</p>
+        <ul><li><b>Chi risponde.</b> Groq (online, chiave gratuita), Apple Intelligence od Ollama (sul Mac). Si scelgono in AI.</li><li><b>Privacy.</b> Con Groq il testo della pagina esce dal Mac; mai dai siti che escludi. Con Apple Intelligence e Ollama non esce niente.</li><li><b>Nomi brevi e file.</b> L'AI può accorciare i nomi delle schede che fissi e dare un nome chiaro ai file scaricati.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌘F</kbd></td><td>Cerca nella pagina</td></tr></table>
+      </details>
+      <details><summary>Siti, password e privacy</summary>
+        <p>Tutto quello che riguarda un sito, dal pulsante accanto al suo indirizzo.</p>
+        <ul><li><b>Pannello del sito.</b> Permessi, zoom e pubblicità per quel sito.</li><li><b>Password.</b> Nova le salva cifrate e le riempie; le importi da altri browser con un file CSV.</li><li><b>Siti sospetti.</b> Un avviso rosso prima di aprire un sito segnalato come phishing.</li><li><b>Pubblicità e cookie.</b> Il blocco è facoltativo; i banner dei cookie li rifiuta da solo.</li></ul>
+        <table class="tabella"><tr><td><kbd>⇧⌘L</kbd></td><td>Riempi password nella pagina</td></tr><tr><td><kbd>⌥⌘P</kbd></td><td>Gestore password</td></tr></table>
+      </details>
+      <details><summary>PDF, stampa, file e catture</summary>
+        <p>Documenti, immagini e download senza uscire da Nova.</p>
+        <ul><li><b>Stampa.</b> ⌘P apre la finestra di macOS con l'anteprima dei fogli, per le pagine e per i PDF.</li><li><b>PDF.</b> Miniature, ricerca e zoom; funzionano anche dentro le pagine.</li><li><b>Cattura.</b> Un'area, la parte visibile o la pagina intera in PDF.</li><li><b>Download.</b> La freccia in fondo alla sidebar.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌥⌘L</kbd></td><td>Mostra tutti i download</td></tr><tr><td><kbd>⌘P</kbd></td><td>Stampa la pagina</td></tr></table>
+      </details>
+      <details><summary>Audio, video e memoria</summary>
+        <p>La musica continua e vedi quanta memoria usa ogni scheda.</p>
+        <ul><li><b>Muto.</b> L'altoparlante sulla scheda la mette in muto.</li><li><b>Picture in Picture.</b> Cambi scheda e il video continua in una finestrella.</li><li><b>Riposo.</b> Le schede che non usi possono liberare memoria e riprendere da dove erano: è spento finché non lo accendi.</li></ul>
+      </details>
+      <details><summary>Cronologia, scorciatoie e aggiornamenti</summary>
+        <p>Le cose che servono ogni tanto.</p>
+        <ul><li><b>Cronologia.</b> Cerca, filtra per sito e cancella. Con i profili vedi solo quella del profilo in uso.</li><li><b>Scorciatoie.</b> Le cambi tutte, in Scorciatoie.</li><li><b>Impostazioni.</b> Ogni voce ha il suo ? che la spiega; quelle meno usate sono sotto Avanzate.</li><li><b>Aggiornamenti.</b> Nova controlla una volta al giorno se c’è una versione nuova e ti avvisa: installarla lo decidi tu. L’avviso si spegne in Generale.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌘Y</kbd></td><td>Cronologia e archivio</td></tr><tr><td><kbd>⌘/</kbd></td><td>Scorciatoie da tastiera</td></tr></table>
+      </details>
+      <details><summary>Se un sito non va</summary>
+        <p>Tre prove, dalla più semplice.</p>
+        <ul><li><b>Ricarica senza cache.</b> Spesso basta questo.</li><li><b>Modalità pulita.</b> In Memoria e diagnosi: spegne quello che Nova aggiunge alle pagine. Se il sito va solo così, dipende da Nova.</li><li><b>Registro errori.</b> Nella stessa sezione: Copia o Salva, e mandalo.</li></ul>
+        <table class="tabella"><tr><td><kbd>⇧⌘R</kbd></td><td>Ricarica ignorando la cache</td></tr><tr><td><kbd>⌘↩</kbd></td><td>Ispeziona elemento (apri o chiudi l'ispettore)</td></tr></table>
+      </details>
+    </div>
+  </main>
+  <footer><a href="it.html">Torna alla pagina di Nova</a></footer>
+  <script src="guida.js"></script>
+</body>
+</html>

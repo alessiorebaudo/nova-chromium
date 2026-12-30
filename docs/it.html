@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="it" class="aurora notte">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nova, un browser per Mac calmo e ordinato</title>
+  <meta name="description" content="Nova è un browser per Mac con le schede di lato, una barra che fa tutto e una finestra che prende il colore dei siti.">
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="liquido" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.009 0.012" numOctaves="1" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="46" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+  <header class="testata vetro">
+    <a class="marchio" href="it.html"><img src="img/logo.png" alt="">Nova</a>
+    <nav><a href="guida.html">Guida</a><a href="https://github.com/alessiorebaudo/nova-chromium">GitHub</a><a href="#scarica">Scarica</a><a class="lingua" href="./" lang="en" hreflang="en">English</a></nav>
+  </header>
+
+  <main>
+    <div class="cielo">
+    <div class="apertura">
+      <a class="annuncio" href="https://github.com/alessiorebaudo/nova-chromium/releases/latest"><b>Beta</b> Nova è pronta da provare</a>
+      <h1><span class="spento">Arc si è spento.</span><br><span class="accendi">Accendi Nova.</span></h1>
+      <p>Un browser per Mac, calmo e ordinato, con il motore di Chrome.</p>
+      <div class="tasti"><a class="tasto" href="#scarica">Scarica per Mac</a><a class="tasto secondo" href="https://github.com/alessiorebaudo/nova-chromium">Guarda su GitHub</a></div>
+    </div>
+
+    <div class="scena" id="scena">
+      <div class="lastra dietro sinistra"><picture><img src="img/lettura-chiaro.jpg?v=3" alt="" width="1800" height="1125"></picture></div>
+      <div class="lastra dietro destra"><picture><img src="img/divisa-chiaro.jpg?v=3" alt="" width="1800" height="1125"></picture></div>
+      <div class="lastra davanti"><picture><img src="img/schede-chiaro.jpg?v=3" alt="Nova con le schede a sinistra e la pagina del telescopio Webb aperta" width="1800" height="1125"></picture></div>
+      <i class="goccia g1" aria-hidden="true"></i><i class="goccia g2" aria-hidden="true"></i>
+    </div>
+    </div>
+
+    <div class="mazzo">
+    <section class="funzione" data-tinta="#3a6fd8" style="--c:#3a6fd8;--n:0">
+      <div><h2>Le schede stanno di lato</h2><p>In colonna i titoli si leggono anche quando ne hai tante.</p></div>
+      <div class="lastra"><video muted loop playsinline preload="metadata" poster="img/schede-chiaro.jpg?v=3" width="1600" height="1000" aria-label="Filmato: si passa da una scheda all’altra e la finestra cambia colore"><source src="video/schede.mp4?v=3" type="video/mp4"></video></div>
+    </section>
+    <section class="funzione" data-tinta="#7b4dff" style="--c:#7b4dff;--n:1">
+      <div><h2>Una barra fa tutto</h2><p>Scrivi un indirizzo, il nome di una scheda, un comando o un conto. Trovi tutto nello stesso posto.</p></div>
+      <div class="lastra"><video muted loop playsinline preload="metadata" poster="img/comandi-chiaro.jpg?v=3" width="1600" height="1000" aria-label="Filmato: si scrive nella barra di Nova e si apre una scheda"><source src="video/barra.mp4?v=3" type="video/mp4"></video></div>
+    </section>
+    <section class="funzione" data-tinta="#9a8650" style="--c:#9a8650;--n:2">
+      <div><h2>Prende il colore del sito</h2><p>La barra si tinge della pagina che stai guardando. Provalo: clicca una scheda.</p></div>
+      <div class="lastra"><div class="prova-nova" style="--s:#9a8650;--l:#e6e1d0">
+        <div class="pn-lato"><span class="pallini" aria-hidden="true"><i></i><i></i><i></i></span><span class="pn-url">science.nasa.gov</span><div class="pn-schede"><button type="button" data-c="#9a8650" data-l="#e6e1d0" data-u="science.nasa.gov" aria-pressed="true"><i style="background:#9a8650"></i>James Webb Telescope</button><button type="button" data-c="#3fae62" data-l="#d2e8d6" data-u="linuxmint.com" aria-pressed="false"><i style="background:#3fae62"></i>Linux Mint</button><button type="button" data-c="#d4472f" data-l="#f7d9d9" data-u="ubuntu.com" aria-pressed="false"><i style="background:#d4472f"></i>Ubuntu</button><button type="button" data-c="#4f7fd8" data-l="#d8e1f9" data-u="openstreetmap.org" aria-pressed="false"><i style="background:#4f7fd8"></i>OpenStreetMap</button></div></div>
+        <div class="pn-pagine"><img class="pg" src="img/pagine/nasa.jpg" alt="Pagina di James Webb Telescope" loading="lazy"><img class="pg" src="img/pagine/mint.jpg" alt="Pagina di Linux Mint" loading="lazy" hidden><img class="pg" src="img/pagine/ubuntu.jpg" alt="Pagina di Ubuntu" loading="lazy" hidden><img class="pg" src="img/pagine/mappa.jpg" alt="Pagina di OpenStreetMap" loading="lazy" hidden></div>
+      </div></div>
+    </section>
+    <section class="funzione" data-tinta="#e8590c" style="--c:#e8590c;--n:3">
+      <div><h2>Tab, e cerchi lì dentro</h2><p>Scrivi il nome di un sito, premi Tab e cerchi al suo interno. Aggiungi i siti che vuoi, e le scorciatoie le decidi tu.</p></div>
+      <div class="lastra"><video muted loop playsinline preload="metadata" poster="img/tab-chiaro.jpg?v=3" width="1600" height="1000" aria-label="Filmato: nella barra si scrive wiki, si preme Tab e si cerca su Wikipedia"><source src="video/tab.mp4?v=3" type="video/mp4"></video></div>
+    </section>
+    <section class="funzione" data-tinta="#d94f6a" style="--c:#d94f6a;--n:4">
+      <div><h2>Spazi che non si mischiano</h2><p>Lavoro da una parte, il resto dall’altra, ognuno col suo colore. Con un profilo restano separati anche accessi e cronologia.</p></div>
+      <div class="lastra"><video muted loop playsinline preload="metadata" poster="img/spazi-chiaro.jpg?v=3" width="1600" height="1000" aria-label="Filmato: si passa da uno spazio all’altro, con schede e colori diversi"><source src="video/spazi.mp4?v=3" type="video/mp4"></video></div>
+    </section>
+    <section class="funzione" data-tinta="#2a9d6a" style="--c:#2a9d6a;--n:5">
+      <div><h2>Due pagine, fianco a fianco</h2><p>La mappa da una parte, l’articolo dall’altra, senza saltare avanti e indietro. Puoi arrivare a quattro.</p></div>
+      <div class="lastra"><video muted loop playsinline preload="metadata" poster="img/divisa-chiaro.jpg?v=3" width="1600" height="1000" aria-label="Filmato: due pagine si affiancano in Nova"><source src="video/divisa.mp4?v=3" type="video/mp4"></video></div>
+    </section>
+    </div>
+
+    <section class="chicche">
+      <h2>E poi le chicche</h2>
+      <ul>
+        <li class="larga"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="40" height="32" rx="6"/><rect x="12" y="15" width="24" height="18" rx="4"/><path d="M29 20h3v3M19 28h-3v-3"/></svg><b>Un’occhiata al volo</b><span>Tieni premuto su un link: la pagina si apre sopra, senza perdere quella che stai leggendo.</span></li>
+        <li class="larga"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="9" width="40" height="30" rx="6"/><rect x="24" y="23" width="16" height="12" rx="3"/><path d="M13 17l7 5-7 5z"/></svg><b>Il video ti segue</b><span>Cambi scheda mentre guardi qualcosa e continua in una finestrella.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6h16v16H6zM28 6h14v10H28zM6 28h16v14H6zM28 22h14v20H28z"/></svg><b>La Home la componi tu</b><span>Orologio, calendario, meteo, note e siti: scegli i blocchi.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-5-4-12-5-19-3v30c7-2 14-1 19 3 5-4 12-5 19-3V9c-7-2-14-1-19 3zM24 12v30"/></svg><b>Leggi e basta</b><span>Restano testo e immagini, con lo sfondo che vuoi.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="24" r="5"/><circle cx="30" cy="10" r="5"/><circle cx="37" cy="33" r="5"/><circle cx="21" cy="40" r="3"/><path d="M14 21l12-8M15 26l17 5M33 14l3 14M13 29l6 9"/></svg><b>Grafo della navigazione</b><span>Vedi da quale pagina sei arrivato a quale.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 7h28v24L28 41H10zM28 41V31h10M17 16h14M17 23h10"/></svg><b>Note sui siti</b><span>Un appunto per ogni sito, lì quando ci torni.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 39l20-20M27 15l6 6M34 6v8M30 10h8M13 9v6M10 12h6M39 27v6M36 30h6"/></svg><b>Boost</b><span>Nascondi un pezzo di pagina che ti dà noia, o cambiagli colore.</span></li>
+        <li class="larga"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="12" width="17" height="24" rx="5"/><rect x="31" y="6" width="13" height="15" rx="4"/><rect x="31" y="27" width="13" height="15" rx="4"/><path d="M21 24h5M26 24c0-6 1-10 5-10M26 24c0 6 1 10 5 10"/></svg><b>I link al posto giusto</b><span>Quelli di Mail e Messaggi si aprono in una mini finestra, o nello spazio che decidi tu.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 7h13v13H7zM28 7h13v13H28zM7 28h13v13H7zM28 28h5v5h-5zM36 36h5v5h-5zM36 28h5M28 41v-3"/></svg><b>Codice QR</b><span>Inquadri e la pagina è sul telefono.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 15V9a2 2 0 012-2h6M33 7h6a2 2 0 012 2v6M41 33v6a2 2 0 01-2 2h-6M15 41H9a2 2 0 01-2-2v-6M22 7h4M22 41h4M7 22v4M41 22v4"/></svg><b>Cattura</b><span>Un’area o la pagina intera.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="15" cy="31" r="7"/><circle cx="33" cy="31" r="7"/><path d="M22 30q2-2 4 0M5 21h38M12 21l4-13h16l4 13"/></svg><b>Incognito</b><span>Chiudi la finestra e cronologia e cookie spariscono.</span></li>
+        <li class="larga"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 8q2 12 14 14-12 2-14 14-2-12-14-14 12-2 14-14zM37 29q1 6 7 7-6 1-7 7-1-6-7-7 6-1 7-7z"/></svg><b>AI, se la vuoi</b><span>Riassunti e domande sulla pagina. Con Ollama resta tutto sul Mac, con Groq il testo va online. Si spegne con un interruttore.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 36a18 18 0 1136 0M24 36l9-13M10 36h4M34 36h4M24 18v4"/></svg><b>Memoria</b><span>Vedi quanta ne usa ogni scheda e la metti a riposo.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 6v12c0 10-6 17-15 20-9-3-15-10-15-20V11zM17 23l5 5 10-10"/></svg><b>Privacy</b><span>Blocca la pubblicità, se vuoi, e salva le password nel Portachiavi.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="5" width="28" height="38" rx="6"/><path d="M16 12h16M17 23h4M19 21v4M28 23h4M17 34l4 4M21 34l-4 4M28 35h4M28 38h4"/></svg><b>Calcoli nella barra</b><span>Scrivi 12×7+3 e il risultato è lì, pronto da copiare.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 12h20M15 7v5M22 12c-2 9-8 15-16 18M10 18c3 6 8 10 14 12M26 42l8-20 8 20M29 35h10"/></svg><b>Traduci la pagina</b><span>La leggi nella tua lingua, lì dov’è.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h18l10 10v28H11zM29 5v10h10M17 24h16M17 31h16M17 37h9"/></svg><b>PDF senza uscire</b><span>Miniature, ricerca e zoom, dentro Nova.</span></li>
+        <li class=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 17a16 16 0 11-2 12M8 9v10h10M25 16v10l7 5"/></svg><b>Chiusa per sbaglio?</b><span>La riapri, o la ritrovi nella cronologia.</span></li>
+        <li class="larga"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l20 35H4zM24 19v11M24 35.5v.5"/></svg><b>Occhio ai siti truffa</b><span>Prima di aprire un indirizzo segnalato come phishing compare un avviso rosso.</span></li>
+      </ul>
+    </section>
+
+    <section class="storia">
+      <h2>Perché l'ho fatto</h2>
+      <p>Ho usato Arc, Zen e Vivaldi, e a ognuno mancava qualcosa. Per me Arc era quello definitivo, poi l'hanno spento.</p>
+      <p>Così mi sono fatto il mio. Adesso puoi usarlo anche tu.</p>
+    </section>
+
+    <section class="trasloco">
+      <h2>Trasloco facile</h2>
+      <p>Porti dentro preferiti e dati da Safari, Chrome, Edge, Brave, Vivaldi, Opera o Firefox. Se i dati di Arc sono ancora sul Mac, Nova prova a riprendere anche i tuoi spazi. L’altro browser non viene toccato.</p>
+      <ul><li>Safari</li><li>Chrome</li><li>Arc</li><li>Vivaldi</li><li>Firefox</li><li>Edge</li><li>Brave</li><li>Opera</li></ul>
+    </section>
+
+    <section class="trasloco">
+      <h2>Aiutami a migliorarlo</h2>
+      <p>I consigli per migliorarlo sono benvenuti, e cerco persone che vogliano svilupparlo con me. Scrivimi su GitHub.</p>
+      <div class="tasti"><a class="tasto" href="https://github.com/alessiorebaudo/nova-chromium/issues">Proponi un’idea o partecipa</a><a class="tasto secondo" href="https://github.com/alessiorebaudo/nova-chromium">Guarda su GitHub</a></div>
+    </section>
+
+    <section class="scarica" id="scarica">
+      <img class="astro" src="img/logo.png" alt="">
+      <h2>Scarica Nova</h2>
+      <div class="tasti">
+        <a class="tasto" id="dl-arm64" href="https://github.com/alessiorebaudo/nova-chromium/releases/latest">Mac con chip Apple</a>
+        <a class="tasto secondo" id="dl-intel" href="https://github.com/alessiorebaudo/nova-chromium/releases/latest">Mac con Intel</a>
+      </div>
+      <p>Trascina Nova in Applicazioni. La prima volta aprila con clic destro e poi "Apri": non è ancora firmata da Apple.</p>
+      <p class="piccolo" id="versione">Nova è in beta: la sto ancora sviluppando e ha bisogno di essere provata. Qualcosa può non funzionare: se succede, <a href="https://github.com/alessiorebaudo/nova-chromium/issues">scrivimelo su GitHub</a>.</p>
+    </section>
+  </main>
+
+  <footer>Nova è fatto da @alessiorebaudo e non è legato ad Arc, Zen o Vivaldi. <a href="guida.html">Guida completa</a>  <p class="piccolo">Nelle immagini: pagine di NASA, Linux Mint, Ubuntu, Python, OpenStreetMap (© i contributori) e Wikipedia (CC BY-SA). I marchi sono dei rispettivi proprietari.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

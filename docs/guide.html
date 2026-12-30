@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nova guide</title>
+  <meta name="description" content="How Nova, the Mac browser, works.">
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="testata">
+    <a class="marchio" href="./"><img src="img/logo.png" alt="">Nova</a>
+    <nav><a href="guide.html" aria-current="page">Guide</a><a href="https://github.com/alessiorebaudo/nova-chromium">GitHub</a><a href="./#scarica">Download</a><a class="lingua" href="guida.html" lang="it" hreflang="it">Italiano</a></nav>
+  </header>
+  <main class="largo guida">
+    <h1>Nova guide</h1>
+    <p>The same topics as the guide inside the browser. Shortcuts can be changed in Settings.</p>
+    <input id="cerca" class="vetro" type="search" placeholder="Search the guide, for example: password" aria-label="Search the guide">
+    <p id="niente" hidden>Nothing found. Try a shorter word.</p>
+    <div class="gruppo">
+      <h2>Getting started</h2>
+      <details open><summary>Welcome to Nova</summary>
+        <p>Tabs live on the left: saved ones above the line, open ones below.</p>
+        <ul><li><b>Save.</b> Drag a tab above the line, or press ⌘D to choose its name and place.</li><li><b>Fixed link.</b> A pinned tab always restarts from its own address: close it and it stays in place.</li><li><b>Folders.</b> Even one inside another. Right-click → Rename for name and icon.</li><li><b>At the bottom.</b> Spaces, downloads, Tools (the wand) and settings.</li><li><b>Coming from another browser?</b> Bring everything over with Import: your other browser is left untouched.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌘S</kbd></td><td>Show or hide the sidebar</td></tr><tr><td><kbd>⌘D</kbd></td><td>Add to bookmarks…</td></tr><tr><td><kbd>⇧⌘D</kbd></td><td>Pin or unpin</td></tr><tr><td><kbd>⌥⌘N</kbd></td><td>New folder</td></tr></table>
+      </details>
+      <details><summary>The ⌘T bar</summary>
+        <p>Type an address, a search, a command or a tab name: find it all from here.</p>
+        <ul><li><b>Filters.</b> &gt; commands only, @ tabs only, # history and archive.</li><li><b>Search inside sites.</b> Type "maps" or "yt", press Tab and search within that site.</li><li><b>Math.</b> Type 12*7+3: Return copies the result.</li><li><b>Settings.</b> Type the name of any setting to change it right away.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌘T</kbd></td><td>New tab</td></tr><tr><td><kbd>⌘L</kbd></td><td>Open an address in the current tab</td></tr><tr><td><kbd>⌥⌘V</kbd></td><td>New tab from the clipboard</td></tr></table>
+      </details>
+      <details><summary>Spaces and profiles</summary>
+        <p>Separate groups of tabs, such as work and personal, each with its color and icon.</p>
+        <ul><li><b>Switch space.</b> Click the dots, press ⌃1…⌃5 or swipe on the sidebar with two fingers.</li><li><b>Right-click a dot.</b> New space, colors, icon, order, rename and delete.</li><li><b>Color.</b> The window takes it from the site or the space: choose in Appearance.</li><li><b>Separate profiles.</b> Each space with a profile has its own cookies, logins, history and passwords.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌥⌘→</kbd></td><td>Next space</td></tr><tr><td><kbd>⌥⌘←</kbd></td><td>Previous space</td></tr></table>
+      </details>
+      <details><summary>Split view and previews</summary>
+        <p>Several pages together, without losing the one you are reading.</p>
+        <ul><li><b>Split view.</b> From two to four pages.</li><li><b>Preview (Peek).</b> ⇧-click opens a link over the page; press and hold does the same. From pinned tabs it happens automatically for other sites.</li><li><b>Keep it.</b> ⌘O turns it into a tab, Esc closes it.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌃=</kbd></td><td>Split view with the previous tab</td></tr><tr><td><kbd>⌘O</kbd></td><td>Open a Peek or mini window as a tab</td></tr></table>
+      </details>
+      <details><summary>Tools</summary>
+        <p>The wand at the bottom of the sidebar. The page stays visible; Esc goes back to your tabs.</p>
+        <ul><li><b>Reader.</b> Only text and images, with the background and font you like.</li><li><b>Translate.</b> The page in your language.</li><li><b>AI.</b> Questions and summaries about the page you are on.</li><li><b>Notes.</b> One per site, saved automatically.</li><li><b>Boosts.</b> Click a block on the page to hide it or change its colors and fonts.</li><li><b>Writing.</b> macOS spelling, capitals, quotes and replacements: off until you turn them on.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌥⌘R</kbd></td><td>Reader mode</td></tr><tr><td><kbd>⌃⌘T</kbd></td><td>Translate the page</td></tr></table>
+      </details>
+    </div>
+    <div class="gruppo">
+      <h2>More topics</h2>
+      <details><summary>Moving between tabs</summary>
+        <p>Open tabs stay ready: switching is instant.</p>
+        <ul><li><b>⌃Tab.</b> Go back to the previous tab.</li><li><b>Closed by mistake?</b> Reopen it, or find it in History.</li><li><b>When you reopen Nova</b> your tabs and site logins come back.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌃Tab</kbd></td><td>Recent tabs with previews (hold ⌃ and press Tab again)</td></tr><tr><td><kbd>⇧⌘T</kbd></td><td>Reopen a closed tab</td></tr></table>
+      </details>
+      <details><summary>Links from other apps</summary>
+        <p>Links from Mail, Messages and other apps go where you want.</p>
+        <ul><li><b>Default browser.</b> Links from other apps open in a mini window; ⌘O moves them into a tab.</li><li><b>Link rules.</b> Choose which space they open in: for example github.com always in Work.</li><li><b>Site windows.</b> If a site tries to open one without your click, Nova stops it and tells you.</li></ul>
+      </details>
+      <details><summary>Find in page and AI</summary>
+        <p>⌘F searches the page and, if nothing is found, Return asks the AI. Questions and summaries are also in Tools → AI.</p>
+        <ul><li><b>Who answers.</b> Groq (online, free key), Apple Intelligence or Ollama (on your Mac). Choose in AI.</li><li><b>Privacy.</b> With Groq the page text leaves your Mac; never from sites you exclude. With Apple Intelligence and Ollama nothing leaves.</li><li><b>Short names and files.</b> The AI can shorten the names of pinned tabs and give downloads clear names.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌘F</kbd></td><td>Find in page</td></tr></table>
+      </details>
+      <details><summary>Sites, passwords and privacy</summary>
+        <p>Everything about a site, from the button next to its address.</p>
+        <ul><li><b>Site panel.</b> Permissions, zoom and ads for that site.</li><li><b>Passwords.</b> Nova stores them encrypted and fills them in; import them from other browsers with a CSV file.</li><li><b>Suspicious sites.</b> A red warning before opening a site reported as phishing.</li><li><b>Ads and cookies.</b> Blocking is optional; cookie banners are declined automatically.</li></ul>
+        <table class="tabella"><tr><td><kbd>⇧⌘L</kbd></td><td>Fill the password on the page</td></tr><tr><td><kbd>⌥⌘P</kbd></td><td>Password manager</td></tr></table>
+      </details>
+      <details><summary>PDF, printing, files and captures</summary>
+        <p>Documents, images and downloads without leaving Nova.</p>
+        <ul><li><b>Print.</b> ⌘P opens the macOS window with a sheet preview, for pages and PDFs.</li><li><b>PDF.</b> Thumbnails, search and zoom; they work inside pages too.</li><li><b>Capture.</b> An area, the visible part or the whole page as PDF.</li><li><b>Downloads.</b> The arrow at the bottom of the sidebar.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌥⌘L</kbd></td><td>Show all downloads</td></tr><tr><td><kbd>⌘P</kbd></td><td>Print the page</td></tr></table>
+      </details>
+      <details><summary>Audio, video and memory</summary>
+        <p>Music keeps playing and you can see how much memory each tab uses.</p>
+        <ul><li><b>Mute.</b> The speaker on a tab mutes it.</li><li><b>Picture in Picture.</b> Switch tabs and the video continues in a small window.</li><li><b>Sleep.</b> Unused tabs can free memory and resume where they were: off until you turn it on.</li></ul>
+      </details>
+      <details><summary>History, shortcuts and updates</summary>
+        <p>Things you need now and then.</p>
+        <ul><li><b>History.</b> Search, filter by site and delete. With profiles you only see the current one.</li><li><b>Shortcuts.</b> Change any of them in Shortcuts.</li><li><b>Settings.</b> Each item has its own ? that explains it; less used ones are under Advanced.</li><li><b>Updates.</b> Nova checks once a day for a new version and tells you: installing is up to you. Turn the notice off in General.</li></ul>
+        <table class="tabella"><tr><td><kbd>⌘Y</kbd></td><td>History and archive</td></tr><tr><td><kbd>⌘/</kbd></td><td>Keyboard shortcuts</td></tr></table>
+      </details>
+      <details><summary>If a site misbehaves</summary>
+        <p>Three tries, starting with the simplest.</p>
+        <ul><li><b>Reload without cache.</b> This is often enough.</li><li><b>Clean mode.</b> In Memory and diagnostics: turns off what Nova adds to pages. If the site only works this way, Nova is the cause.</li><li><b>Error log.</b> In the same section: Copy or Save it, and send it.</li></ul>
+        <table class="tabella"><tr><td><kbd>⇧⌘R</kbd></td><td>Reload ignoring the cache</td></tr><tr><td><kbd>⌘↩</kbd></td><td>Inspect element (open or close the inspector)</td></tr></table>
+      </details>
+    </div>
+  </main>
+  <footer><a href="./">Back to the Nova page</a></footer>
+  <script src="guida.js"></script>
+</body>
+</html>
